@@ -1,280 +1,280 @@
 {
-  "updatedAt": "2026-12-26 05:00",
+  "updatedAt": "2026-12-26 08:55",
   "source": "manual",
   "items": {
     "AVGO": {
       "changePct": -0.31777805579881946,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:54",
       "source": "Yahoo Finance"
     },
     "MSFT": {
       "changePct": 1.3950153190934609,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "GOOGL": {
       "changePct": 1.2058599958537797,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "AMZN": {
       "changePct": 0.35499926804273546,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "NVDA": {
       "changePct": 0.7243803707123146,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "PLTR": {
       "changePct": 0.15878362122888132,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "NOW": {
       "changePct": 2.79200819672132,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "TSLA": {
       "changePct": -0.12689711182173494,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "COHR": {
       "changePct": -1.6543766476903834,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "CIEN": {
       "changePct": -2.5621400976747477,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "LITE": {
       "changePct": -1.8105871209180218,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "GLW": {
       "changePct": -1.8240146654445417,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "MRVL": {
       "changePct": -2.41220075343298,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "RKLB": {
       "changePct": -1.6639080059238702,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "ASTS": {
       "changePct": -2.556022408963587,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "RDW": {
       "changePct": 0.6369426751592362,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "PL": {
       "changePct": -1.9500780031201248,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "CRWV": {
       "changePct": 2.350197344815205,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "NBIS": {
       "changePct": -0.1468890987304591,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "IREN": {
       "changePct": 8.616600790513832,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "HUT": {
       "changePct": 0.4262574595055414,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "TSLL": {
       "changePct": -0.3009027081243845,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "TEM": {
       "changePct": -0.9080083358142507,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "NFLX": {
       "changePct": 1.2972972972973027,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "AAPL": {
       "changePct": 0.9461787810647458,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "SBUX": {
       "changePct": 1.1954459203035965,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "DIS": {
       "changePct": 0.9856232399585094,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "NKE": {
       "changePct": 0.8482278097546233,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "BYND": {
       "changePct": -0.9331259720062148,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "QQQ": {
       "changePct": 0.5286005374597704,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "VOO": {
       "changePct": 0.7832511585898464,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "ETN": {
       "changePct": -0.18160707374438467,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "SU.PA": {
       "changePct": 0,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "VRT": {
       "changePct": -0.7594801305022129,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "GEV": {
       "changePct": -0.1264160437914961,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "ENR.DE": {
       "changePct": 3.1198191409193785,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "7011.T": {
       "changePct": -1.998841251448436,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "MU": {
       "changePct": -1.4059115728311373,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "FN": {
       "changePct": -1.6093966174435974,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "CLS": {
       "changePct": 0.5532867869845955,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "SIVE.ST": {
       "changePct": -0.5185185185185206,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "IQE.L": {
       "changePct": 5.1070840197693474,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "AXTI": {
       "changePct": -3.797814207650275,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "5802.T": {
       "changePct": -1.892238614496472,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "5016.T": {
       "changePct": -1.7006802721088436,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "ORCL": {
       "changePct": 1.8842301816330107,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "MP": {
       "changePct": 3.692614770459092,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "LYC.AX": {
       "changePct": -1.2867647058823581,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "NEO.TO": {
       "changePct": -5.437352245862883,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "META": {
       "changePct": 0.9134233518665552,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "AMD": {
       "changePct": -1.337106763463349,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "0981.HK": {
       "changePct": -0.9442446043165347,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "BABA": {
       "changePct": 0.19971804511278393,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "0700.HK": {
       "changePct": -0.4437049362174217,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     },
     "BIDU": {
       "changePct": 0.9070655633354442,
-      "updatedAt": "2026-12-26 05:00",
+      "updatedAt": "2026-12-26 08:55",
       "source": "Yahoo Finance"
     }
   },
